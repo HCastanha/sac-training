@@ -1,2 +1,46 @@
 # sac-training
-SAC training available at learning.sap.com portal as extracted from SAP Analytics Cloud Quick Strat Guide
+SAC training available at learning.sap.com portal as extracted from SAP Analytics Cloud Quick Start Guide
+
+- Learning SAP content
+	- Hands-on Learning
+		- [Student Zone by SAP Learning](https://learning.sap.com/students)
+			- [Exploring SAP Analytics Cloud](https://learning.sap.com/courses/exploring-sap-analytics-cloud)
+				- i: check mark for the modules completed. subitems are additional and need their own check-mark
+				- ✅ Introducing SAP Business Data Cloud
+					- SAP Business Data Cloud and its associated data engineering and data analysis components (including the new Intelligent Applications) are covered in more detail in the [Introducing Business Data Cloud](https://learning.sap.com/courses/introducing-sap-business-data-cloud) course.
+				- ✅ Navigating in SAP Analytics Cloud
+					- To find out more about each of the applications and the options in the side navigation and shell bar, go to [Navigate in SAP Analytics Cloud](https://help.sap.com/docs/SAP_ANALYTICS_CLOUD/00f68c2e08b941f081002fd3691d86a7/2e2403c0452a4f5d8429d7cabe7e0da5.html?locale=en-US) in the SAP Help Portal.
+				- ✅ Managing Files
+					- If you are an SAP Analytics Cloud administrator, you can find more information on SAP Analytics Cloud security and monitoring in the [Managing Security and Administration in SAP Analytics Cloud](https://learning.sap.com/courses/managing-security-and-administration-in-sap-analytics-cloud) course.
+				- ✅ Explaining Data Sources and Connections
+					- For more information, see: [The SAP Analytics Cloud System Requirements and Technical Prerequisites](https://help.sap.com/viewer/00f68c2e08b941f081002fd3691d86a7/release/en-US/11b4e5ff76eb4747bc255d7037be1f01.html)
+					- If you are an administrator who wants to further explore live and import connections, go to: [Creating Data Connections for Cloud Applications in SAP Analytics Cloud](https://learning.sap.com/courses/creating-data-connections-for-cloud-applications-in-sap-analytics-cloud) and [Creating Data Connections for On-Premise Data Sources in SAP Analytics Cloud](https://learning.sap.com/courses/creating-data-connections-for-on-premise-data-sources-in-sap-analytics-cloud).
+				- ✅ Creating a Basic Model
+					- [Designing Data Models and Transforming Data in SAP Analytics Cloud](https://learning.sap.com/courses/designing-data-models-and-transforming-data-in-sap-analytics-cloud)
+				- ✅ Working with Microsoft Add-ins
+					- **Additional Learning:** SAP Analytics Cloud, add-In for Microsoft Excel is covered in more detail in the [Creating Workbooks Using the SAP Analytics Cloud, Add-in for Microsoft Office](https://learning.sap.com/courses/creating-workbooks-using-the-sap-analytics-cloud-add-in-for-microsoft-office) course.
+					- **Additional Learning:** The SAP Analysis for Microsoft Office add-in is covered in more detail in the [Discovering SAP Analysis for Microsoft Office](https://learning.sap.com/learning-journeys/discovering-sap-analysis-for-microsoft-office) learning journey.
+				- ✅ Scripting Advanced Stories
+					- Creating extended stories is covered in more detail in the [Designing SAP Analytics Cloud Extended Stories](https://learning.sap.com/courses/designing-sap-analytics-cloud-extended-stories) course.
+				- Describing Planning Features
+					- SAP Analytics Cloud has many planning features that help you plan simpler and faster. These features are covered in detail in the [Performing Manual Planning with SAP Analytics Cloud](https://learning.sap.com/courses/performing-manual-planning-with-sap-analytics-cloud) and [Leveraging Advanced Features in SAP Analytics Cloud for Planning](https://learning.sap.com/courses/leveraging-advanced-features-in-sap-analytics-cloud-for-planning) courses.
+					- 
+			- [Designing Stories in SAP Analytics Cloud](https://learning.sap.com/courses/designing-stories-in-sap-analytics-cloud)
+			- [Designing Data Models and Transforming Data in SAP Analytics Cloud](https://learning.sap.com/courses/designing-data-models-and-transforming-data-in-sap-analytics-cloud)
+			- [Performing Manual Planning with SAP Analytics Cloud](https://learning.sap.com/courses/performing-manual-planning-with-sap-analytics-cloud)
+			- [SAP Certified Associate - Data Analyst - SAP Analytics Cloud](https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1)
+			- [Leveraging Advanced Features in SAP Analytics Cloud for Planning](https://learning.sap.com/courses/leveraging-advanced-features-in-sap-analytics-cloud-for-planning)
+		- [SAP Analytics Cloud | SAP Learning](https://learning.sap.com/products/business-technology-platform/data-analytics/analytics-cloud)
+			- [Introducing SAP Business Data Cloud](https://learning.sap.com/courses/introducing-sap-business-data-cloud)
+			- [Exploring SAP Business Data Cloud](https://learning.sap.com/learning-journeys/exploring-sap-business-data-cloud)
+			- [Exploring SAP Analytics Cloud](https://learning.sap.com/courses/exploring-sap-analytics-cloud)
+			- [Administrating SAP Analytics Cloud](https://learning.sap.com/learning-journeys/administrating-sap-analytics-cloud)
+			- [Managing Performance in SAP Analytics Cloud](https://learning.sap.com/learning-journeys/managing-performance-in-sap-analytics-cloud)
+			- [Exploring Development Options in SAP Analytics Cloud](https://learning.sap.com/learning-journeys/exploring-development-options-in-sap-analytics-cloud)
+			- [Mastering SAP Analytics Cloud for Planning](https://learning.sap.com/learning-journeys/mastering-sap-analytics-cloud-for-planning)
+			- [Creating Custom Widgets for SAP Analytics Cloud Stories](https://learning.sap.com/learning-journeys/creating-custom-widgets-for-sap-analytics-cloud-stories)
+			- [SAP Certified Associate - Data Analyst - SAP Analytics Cloud](https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1)
+			- [Training for SAP Analytics Cloud in SAP Analytics Cloud for Analytics](https://training.sap.com/trainingpath/Analytics-SAP+Analytics+Cloud-SAP+Analytics+Cloud)
+			- [SAP Learning - SAP Community](https://community.sap.com/t5/sap-learning/gh-p/learning)
+			- [Technology | SAP Community](https://community.sap.com/t5/technology/ct-p/technology)
+			- [SAP Analytics Cloud | SAP Community](https://pages.community.sap.com/topics/cloud-analytics)
